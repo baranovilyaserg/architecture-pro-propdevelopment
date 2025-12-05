@@ -1,0 +1,77 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.5 Chrome/138.0.7204.251 Electron/37.6.1 Safari/537.36" version="28.2.5">
+  <diagram id="mindmap-1" name="Mindmap">
+    <mxGraphModel dx="1678" dy="1029" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" value="&lt;b&gt;Безопасность данных&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD966;fontColor=#000000;strokeColor=#000000;align=center;verticalAlign=middle;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry x="400" y="20" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="Публичные" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A9D08E;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="10" y="170" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c1" value="&lt;div&gt;Публичные данные туров&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: искажение / некачественные данные&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: незначительный&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: информация о турах важна для UX, но не критична для бизнес-операций; ошибки влияют на качество сервиса, но не приводят к крупным сбоям.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="10" y="240" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="p1c2" value="&lt;div&gt;Публичные данные объектов недвижимости&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: искажение / некачественные данные&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: значительный (скорректировано)&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: данные об объектах напрямую влияют на продажи и доход; некорректные цены/характеристики приводят к потерям продаж и репутационным рискам.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="10" y="420" width="220" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="i1" value="Внутренние" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#9BC2E6;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="270" y="170" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="i1c1" value="&lt;div&gt;БД собственников&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: потеря данных&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: критический&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: БД используется для предоставления услуг и привязки сделок; потеря данных может остановить обслуживание клиентов и привести к серьезному ущербу.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="270" y="240" width="240" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="i1c2" value="&lt;div&gt;Данные систем компании&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: утечка данных&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: значительный&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: массовая утечка внутренних данных повышает риск репутации и конкурентных затрат; степень критичности зависит от состава данных.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="270" y="420" width="240" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="i1c3" value="&lt;div&gt;Данные бухгалтерского учёта&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: утечка данных&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: значительный&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: даже анонимизированные финансовые агрегаты могут дать конкурентам полезную информацию; при наличии PII/деталей транзакций риск повышается.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="270" y="620" width="240" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="Конфиденциальные" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4B084;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="550" y="160" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c2c1" value="&lt;div&gt;Личные данные клиентов/собственников (ФИО, телефон, email, паспортные/идентификаторы)&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: утечка данных&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: значительный&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: утечка PII влечёт за собой штрафы, репутационные потери и различные обязательства.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="550" y="240" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="c2c2" value="&lt;div&gt;Услуги ЖКХ собственников (история оплат, заявки)&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: утечка / искажение данных&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: значительный&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: искажение влияет на начисления и обслуживание; утечка — репутация и возможные финансовые ошибки.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="550" y="420" width="260" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="c2c3" value="&lt;div&gt;БД системы CRM (операционные данные по сделкам и клиентам)&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: потеря данных&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: критический&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: CRM содержит ключевые данные для продаж и сопровождения сделок — потеря данных нарушит основной бизнес-процесс.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="550" y="620" width="260" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" value="Секретные" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C00000;fontColor=#FFFFFF;fontSize=12;align=center;" parent="1" vertex="1">
+          <mxGeometry x="850" y="170" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="s1c1" value="&lt;div&gt;Номера счетов / банковских карт клиентов и компаний&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: утечка данных&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: критический&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: прямой финансовый ущерб, крупные репутационные и юридические последствия.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="850" y="240" width="280" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="s1c2" value="&lt;div&gt;Токены доступа / API-ключи / ключи шифрования баз данных&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Основная угроза: утечка данных / компрометация&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Оценка: критический&lt;/div&gt;&lt;div&gt;&amp;nbsp; - Обоснование: скомпрометированные ключи приводят к полномасштабному проникновению, утрате конфиденциальности и нарушению работоспособности систем.&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;fontSize=11;align=left;" parent="1" vertex="1">
+          <mxGeometry x="850" y="420" width="280" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" parent="1" source="c1" target="p1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ci" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" parent="1" target="i1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="60" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="350" y="60" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" parent="1" target="c2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670" y="60" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="640" y="60" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_cs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;" parent="1" source="c1" target="s1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

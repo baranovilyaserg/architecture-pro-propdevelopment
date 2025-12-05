@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-hostpath-fixed
+  namespace: audit-zone
+spec:
+  securityContext:
+    runAsNonRoot: true
+  containers:
+    - name: nginx
+      image: nginx:stable
+      securityContext:
+        readOnlyRootFilesystem: true
+  volumes:
+    - name: data
+      emptyDir: {}
+  volumeMounts: []

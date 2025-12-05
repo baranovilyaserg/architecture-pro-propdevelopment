@@ -1,0 +1,45 @@
+[
+  {
+    "kind": "Event",
+    "verb": "get",
+    "objectRef": { "resource": "secrets", "namespace": "kube-system", "name": "default-token-xxxxx" },
+    "user": { "username": "system:serviceaccount:secure-ops:monitoring" },
+    "timestamp": "2025-11-30T12:00:00Z",
+    "reason": "Suspicious access to cluster secrets"
+  },
+  {
+    "kind": "Event",
+    "verb": "create",
+    "objectRef": { "resource": "pods", "name": "privileged-pod", "namespace": "secure-ops" },
+    "user": { "username": "system:serviceaccount:secure-ops:monitoring" },
+    "requestObject": { "spec": { "containers": [ { "name": "pwn", "securityContext": { "privileged": true } } ] } },
+    "timestamp": "2025-11-30T12:01:00Z",
+    "reason": "Privileged pod created"
+  },
+  {
+    "kind": "Event",
+    "verb": "create",
+    "objectRef": { "resource": "pods", "subresource": "exec", "namespace": "kube-system", "name": "coredns-xxxxx" },
+    "user": { "username": "system:serviceaccount:secure-ops:monitoring" },
+    "timestamp": "2025-11-30T12:02:00Z",
+    "reason": "Exec into kube-system pod"
+  },
+  {
+    "kind": "Event",
+    "verb": "delete",
+    "objectRef": { "resource": "configmaps", "name": "audit-policy", "namespace": "kube-system" },
+    "user": { "username": "admin" },
+    "timestamp": "2025-11-30T12:03:00Z",
+    "reason": "Audit policy deleted"
+  },
+  {
+    "kind": "Event",
+    "verb": "create",
+    "objectRef": { "resource": "rolebindings", "name": "escalate-binding", "namespace": "secure-ops" },
+    "user": { "username": "system:serviceaccount:secure-ops:monitoring" },
+    "requestObject": { "roleRef": { "kind": "ClusterRole", "name": "cluster-admin" } },
+    "timestamp": "2025-11-30T12:04:00Z",
+    "reason": "RoleBinding created granting cluster-admin"
+  }
+]
+
