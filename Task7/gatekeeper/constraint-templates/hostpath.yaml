@@ -1,0 +1,24 @@
+apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: k8shostpathprohibited
+spec:
+  crd:
+    spec:
+      names:
+        kind: K8sHostPathProhibited
+  targets:
+    - target: admission.k8s.gatekeeper.sh
+      rego: |
+        package k8shostpathprohibited
+
+        violation[{
+          "msg": msg,
+          "details": {"path": path}
+        }] {
+          some path
+          vol := input.review.object.spec.volumes[_]
+          vol.hostPath
+          path := vol.hostPath.path
+          msg = sprintf("hostPath volumes are prohibited: %v", [path])
+        }

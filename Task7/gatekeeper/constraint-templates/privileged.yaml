@@ -1,0 +1,22 @@
+apiVersion: templates.gatekeeper.sh/v1
+kind: ConstraintTemplate
+metadata:
+  name: k8sprivilegedprohibited
+spec:
+  crd:
+    spec:
+      names:
+        kind: K8sPrivilegedProhibited
+  targets:
+    - target: admission.k8s.gatekeeper.sh
+      rego: |
+        package k8sprivilegedprohibited
+
+        violation[{
+          "msg": msg,
+          "details": {"reason": reason}
+        }] {
+          input.review.object.spec.containers[_].securityContext.privileged == true
+          reason = "container runs privileged"
+          msg = sprintf("privileged containers are prohibited: %v", [input.review.object.metadata.name])
+        }
